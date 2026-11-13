@@ -42,6 +42,12 @@ export function LandingFooter() {
             >
               About
             </Link>
+            <Link
+              href="/friends"
+              className="font-[family-name:var(--font-dm-sans)] text-sm text-text-secondary hover:text-text-dark transition-colors duration-200 cursor-pointer"
+            >
+              Friends
+            </Link>
             <a
               href="https://buymeacoffee.com/benlaurenson"
               target="_blank"
@@ -67,6 +73,17 @@ export function LandingFooter() {
           <div className="flex flex-col items-center md:items-end gap-1">
             <p className="font-[family-name:var(--font-dm-sans)] text-sm text-text-tertiary inline-flex items-center gap-1.5">
               Made with <Heart className="w-3.5 h-3.5 text-brand-coral fill-brand-coral" /> in Perth
+            </p>
+            <p className="font-[family-name:var(--font-dm-sans)] text-xs text-text-tertiary">
+              Friends:{" "}
+              <a
+                href="https://verticalai.com.au"
+                target="_blank"
+                rel="noopener"
+                className="underline underline-offset-2 hover:text-text-dark transition-colors duration-200"
+              >
+                VerticalAI
+              </a>
             </p>
             <p className="font-[family-name:var(--font-dm-sans)] text-xs text-text-tertiary">
               Not affiliated with Up Bank
